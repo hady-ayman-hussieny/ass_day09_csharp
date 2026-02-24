@@ -1,0 +1,15 @@
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.exe
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.deps.json
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.runtimeconfig.json
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.runtimeconfig.dev.json
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.dll
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\bin\Debug\net5.0\day09.pdb
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.GeneratedMSBuildEditorConfig.editorconfig
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.AssemblyInfoInputs.cache
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.AssemblyInfo.cs
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.csproj.CoreCompileInputs.cache
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.dll
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\refint\day09.dll
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.pdb
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\day09.genruntimeconfig.cache
+D:\رواد\c#\9\Day09\day09 c#\day09 solution\day09\obj\Debug\net5.0\ref\day09.dll
